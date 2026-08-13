@@ -9,7 +9,7 @@ Single-page demo built for Wilson Innovations outreach.
 - **Hours:** Mon–Fri 8AM–5PM; Sat & Sun Closed
 - **Staff referenced:** Tom (owner/business name), Angela (phone), Paul (service) — all named in real reviews; woven into copy, no personality section
 - **Tier:** 1 (Clean Slate)
-- **Fonts:** Fragment Mono (display) + Hubot Sans (body) — assigned pair, both Google Fonts
+- **Fonts:** Antic Slab (display) + Hubot Sans (body) — both Google Fonts
 - **Palette:** deep racing green (#15653f) / graphite (#16191b) / off-white (#f4f2ec)
 - **Live URL:** https://wilsoninnovations.net/tom-wilson-auto-repair/
 
